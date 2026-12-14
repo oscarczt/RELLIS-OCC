@@ -2,7 +2,7 @@
 
 The data used in this work are derived from the RELLIS-3D dataset. For implementation convenience, we reorganize the data into the following directory structure. Users can download the original image and point cloud data from the RELLIS-3D dataset. Due to the large size of the full dataset, this repository only provides the final label files. The generated labels can be found in `dataset/9_gt_generation_template/preprocess_cost_gt_new/`.
 
-The related data and code will be released after the paper is accepted.
+The related data will be released after the paper is accepted.
 
 ## Repository Structure
 

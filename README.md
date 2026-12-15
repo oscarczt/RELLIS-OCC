@@ -21,12 +21,6 @@ RELLIS-OCC/
 │   ├── 10_preprocess_output/
 │   └── README.md
 │
-├── data_processing_pipeline/
-│   ├── 1_origin_data_preprocess/
-│   ├── 2_generate_dense_occupancy/
-│   ├── 3_cost_label/
-│   └── README.md
-│
 ├── model/
 │   ├── monoscene/
 │   ├── surroundocc/

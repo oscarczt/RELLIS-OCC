@@ -32,5 +32,4 @@ RELLIS-OCC/
 ## Repository Structure
 
 - 'dataset/RELLIS-OCC/': RELLIS-OCC dataset files, calibration data, labels, templates, and preprocessing outputs.
-- 'data_processing_pipeline/': Scripts for raw data preprocessing, dense occupancy generation, and cost label generation.
 - 'models/': Implementations and adapted code for comparison models, including MonoScene, SurroundOcc, and OpenOccupancy.

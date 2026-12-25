@@ -43,9 +43,6 @@ RELLIS-OCC/
 │   ├── 8_calibration/
 │   ├── 9_gt_generation_template/
 │   │   └── preprocess_cost_gt_new/
-│   ├── 10_preprocess_output/
-│   └── README.md
-└── README.md
 ```
 
 ## Data Source and Attribution
